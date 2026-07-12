@@ -1,4 +1,4 @@
-package com.yogibear;
+package dev.haseeb.forestquest;
 
 import javafx.geometry.Insets;
 import javafx.scene.Scene;
@@ -93,5 +93,4 @@ public class HighScoreTable {
         }
     }
 }
-
 

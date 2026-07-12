@@ -1,4 +1,4 @@
-package com.yogibear;
+package dev.haseeb.forestquest;
 
 public class Level {
 
@@ -72,5 +72,4 @@ public class Level {
         return remainingBaskets;
     }
 }
-
 

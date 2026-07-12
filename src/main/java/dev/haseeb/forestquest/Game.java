@@ -1,4 +1,4 @@
-package com.yogibear;
+package dev.haseeb.forestquest;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -110,5 +110,4 @@ public class Game {
         return elapsedTimeSeconds;
     }
 }
-
 

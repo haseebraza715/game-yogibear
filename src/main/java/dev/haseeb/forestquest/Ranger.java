@@ -1,4 +1,4 @@
-package com.yogibear;
+package dev.haseeb.forestquest;
 
 public class Ranger {
 
@@ -48,5 +48,4 @@ public class Ranger {
         return dist == 1;
     }
 }
-
 

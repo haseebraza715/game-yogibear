@@ -1,4 +1,4 @@
-package com.yogibear;
+package dev.haseeb.forestquest;
 
 public enum TileType {
     EMPTY,
@@ -7,5 +7,4 @@ public enum TileType {
     BASKET,
     ENTRANCE
 }
-
 

@@ -1,4 +1,4 @@
-package com.yogibear;
+package dev.haseeb.forestquest;
 
 import java.util.ArrayDeque;
 import java.util.ArrayList;
@@ -133,5 +133,4 @@ public class LevelGenerator {
         return (((long) x) << 32) | (y & 0xffffffffL);
     }
 }
-
 

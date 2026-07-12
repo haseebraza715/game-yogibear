@@ -1,0 +1,8 @@
+target/
+highscores.txt
+.idea/
+.vscode/
+*.class
+*.iml
+.DS_Store
+

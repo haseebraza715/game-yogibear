@@ -1,4 +1,4 @@
-package com.yogibear;
+package dev.haseeb.forestquest;
 
 import javafx.animation.AnimationTimer;
 import javafx.application.Application;
@@ -18,7 +18,7 @@ import javafx.stage.Stage;
 
 import java.util.Optional;
 
-public class Main extends Application {
+public class ForestBasketQuestApp extends Application {
 
     public static final int TILE_SIZE = 32;
     public static final int GRID_WIDTH = 20;
@@ -120,7 +120,7 @@ public class Main extends Application {
         draw(gc);
         timer.start();
 
-        primaryStage.setTitle("Yogi Bear");
+        primaryStage.setTitle("Forest Basket Quest");
         primaryStage.setScene(scene);
         primaryStage.setResizable(false);
         primaryStage.show();
@@ -165,7 +165,7 @@ public class Main extends Application {
         int score = game.getTotalBasketsCollected();
         TextInputDialog dialog = new TextInputDialog();
         dialog.setTitle("Game Over");
-        dialog.setHeaderText("Yogi lost all lives.\nYour score: " + score);
+        dialog.setHeaderText("You lost all lives.\nYour score: " + score);
         dialog.setContentText("Enter your name:");
         Optional<String> result = dialog.showAndWait();
         result.ifPresent(name -> {
@@ -185,5 +185,3 @@ public class Main extends Application {
         launch(args);
     }
 }
-
-

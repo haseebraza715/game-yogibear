@@ -1,4 +1,4 @@
-package com.yogibear;
+package dev.haseeb.forestquest;
 
 public class Player {
 
@@ -39,5 +39,4 @@ public class Player {
         return lives > 0;
     }
 }
-
 
